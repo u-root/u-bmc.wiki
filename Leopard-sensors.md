@@ -30,6 +30,8 @@ Outlet Temp      | 24.000     | degrees C  | ok    | na        | na        | na 
 PCH Temp         | na         | degrees C  | na    | na        | na        | na        | na        | 66.000    | na        
 ```
 
+Most likely ME metric.
+
 ```
 HSC Input Volt   | 12.300     | Volts      | ok    | na        | 11.300    | na        | na        | 13.200    | na        
 HSC Input Power  | 6.000      | Watts      | ok    | na        | na        | na        | na        | 501.000   | na        

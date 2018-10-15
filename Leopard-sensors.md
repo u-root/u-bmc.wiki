@@ -2,17 +2,13 @@
 ```
 P0 Temp          | na         | degrees C  | na    | na        | na        | na        | na        | 91.000    | na        
 P1 Temp          | na         | degrees C  | na    | na        | na        | na        | na        | 91.000    | na        
-```
-
-```
 P0 DTSmax        | na         | degrees C  | na    | na        | na        | na        | na        | na        | na        
 P1 DTSmax        | na         | degrees C  | na    | na        | na        | na        | na        | na        | na        
-```
-
-```
 P0 Therm Margin  | na         | degrees C  | na    | na        | na        | na        | na        | -4.000    | na        
 P1 Therm Margin  | na         | degrees C  | na    | na        | na        | na        | na        | -4.000    | na        
 ```
+
+Seems to be based in the ME, ignore.
 
 ```
 P3V3             | 0.032      | Volts      | ok    | na        | 2.973     | na        | na        | 3.625     | na        
@@ -65,6 +61,8 @@ P1 core VR POUT  | na         | Watts      | na    | na        | na        | na 
 P1 core VR PIN   | na         | Watts      | na    | na        | na        | na        | na        | 240.000   | na        
 ```
 
+Seems to be based in the ME, ignore.
+
 ```
 P0 DIMM VR0 Temp | na         | degrees C  | na    | na        | na        | na        | na        | 83.000    | na        
 P0 DIMM VR0 Vol  | na         | Volts      | na    | na        | 1.430     | na        | na        | 1.570     | na        
@@ -87,6 +85,8 @@ P1 DIMM VR1 Curr | na         | Amps       | na    | na        | na        | na 
 P1 DIMM VR1 POUT | na         | Watts      | na    | na        | na        | na        | na        | 47.000    | na        
 P1 DIMM VR1 PIN  | na         | Watts      | na    | na        | na        | na        | na        | 47.000    | na        
 ```
+
+Seems to be based in the ME, ignore.
 
 ```
 P0 Package Power | na         | Watts      | na    | na        | na        | na        | na        | na        | na        
@@ -149,6 +149,8 @@ Chassis Pwr Sts  | 0x0        | discrete   | 0x0180| na        | na        | na 
 VR HOT           | na         | discrete   | na    | na        | na        | na        | na        | na        | na        
 CPU_DIMM HOT     | na         | discrete   | na    | na        | na        | na        | na        | na        | na        
 ```
+
+Seems to be based in the ME, ignore. Can possibly be derived from GPIOs?
 
 ```
 Airflow          | 0.000      | CFM        | ok    | na        | na        | na        | na        | na        | na        

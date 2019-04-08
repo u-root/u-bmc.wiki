@@ -1,14 +1,15 @@
 Welcome to the u-bmc wiki!
 
-# Tips & Tricks
+# Boot time tweaking
 
-## Calling gRPC inside the simulator
+Things we know add seconds when booting and what can be done.
 
-When developing in the simulator it is useful to be able to do gRPC calls since NC-SI is not implemented in QEMU in any meaningful manner.
+## Verified boot
 
-This used to be complicated, but now you can just use `ubmcctl` directly from the shell. Like this:
+Verified boot adds about 8 seconds in simulator before the real kernel has been kexec'd.
 
-```
-# ubmcctl GetFans
-# ubmcctl SetFan fan: 0, mode: FAN_MODE_PERCENTAGE, percentage: 50
-```
+## Ubifs
+You can tweak what compression Ubifs is created to use. LZO and Zlib is what linux supports, we're using Zlib right now as it buys about 10% space. At 2019-04-08 the measurement was LZO at 13.35 MiB and Zlib at 12.29 MiB (46% vs 42% free).
+
+It adds 1-2 seconds to the boot time though in the simulator (but the simulator is pretty slow)
+Loader stage: 6.5 sec (LZO) - > 7.6 sec (Zlib)

@@ -1,5 +1,36 @@
 Welcome to the u-bmc wiki!
 
+# Nameserver setup for ACME
+
+The recommended setup is a server running `unbound` in a release newer than 1.7.2.
+
+Example configuration:
+
+```
+server:
+        # allow_setrd is needed to force a recursive lookup
+        # to follow through with the forward for all requests
+	access-control: 0.0.0.0/0 allow_setrd
+	access-control: ::/0 allow_setrd
+	interface: 0.0.0.0
+	interface: ::
+	hide-identity: yes
+	hide-version: yes
+	minimal-responses: yes
+	# Needed if you run u-bmc in a simulator on localhost
+	do-not-query-localhost: no
+        # Enable for helpful debugging
+	# verbosity: 4
+	local-zone: "." refuse
+	local-zone: "u-bmc.tk" transparent
+
+forward-zone:
+	name: "demo.u-bmc.tk"
+	forward-addr: 127.0.0.1@6053
+```
+
+Ensure that you add NS records into the domain (in this case `demo.u-bmc.tk`) for the machine you're running this on.
+
 # Boot time tweaking
 
 Things we know add seconds when booting and what can be done.
